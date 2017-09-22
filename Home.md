@@ -24,7 +24,10 @@ To make the experience of the game amazing, we are working on a whole new AI eng
 # Team Roles:
 
 Frontend and Game Logic Engineer - Brian Badura (@brianbad)
+
 Backend and Application Deployment - Sriram Subramanium (@sriramsu)
+
 AI Engineer - Jacob Belewich (@jacobbel)
+
 Gossip Engine Developer - Anand Balakrishnan (@anandbal)
 
