@@ -4,7 +4,7 @@ Pendragon is 2D, orthogonal role-playing game set in the medieval era. You start
 
 To make the experience of the game amazing, we are working on a whole new AI engine called "Ripple Gossip". The Ripple Gossip engine simulates realistic communication between game entities, where monsters will remember your actions and spread word about it unless you stop them, and NPCs will sing songs about your good deeds.
 
-## Some cool features:
+## Some cool Add-on features:
 
 - Quests
   - Player can receive missions from specific NPCs to complete. Completion can result in rewards for the player.
