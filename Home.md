@@ -25,7 +25,7 @@ To make the experience of the game amazing, we are working on a whole new AI eng
 
 Frontend and Game Logic Engineer - Brian Badura (@brianbad)
 
-Backend and Application Deployment - Sriram Subramanium (@sriramsu)
+Backend and Application Deployment - Sriram Subramanian (@sriramsu)
 
 AI Engineer - Jacob Belewich (@jacobbel)
 
